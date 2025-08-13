@@ -1,0 +1,34 @@
+
+# MySQL Database Commands
+
+# Start MySQL
+mysql -u root -p
+
+# Database Operations
+CREATE DATABASE car_rental;
+USE car_rental;
+SHOW DATABASES;
+DROP DATABASE car_rental;
+
+# Table Operations
+SHOW TABLES;
+DESCRIBE table_name;
+
+# User Management
+CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON car_rental.* TO 'username'@'localhost';
+FLUSH PRIVILEGES;
+
+# Common Queries
+SELECT * FROM users;
+SELECT * FROM cars;
+SELECT * FROM bookings;
+
+# Backup Database
+mysqldump -u username -p car_rental > backup.sql
+
+# Restore Database
+mysql -u username -p car_rental < backup.sql
+
+# Exit MySQL
+EXIT;
